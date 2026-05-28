@@ -47,18 +47,18 @@
           <div class="mb-5">
             <h4 class="text-xl font-semibold text-gray-800 dark:text-gray-200 mb-2">Stack Technique :</h4>
             <ul class="list-disc list-inside text-gray-700 dark:text-gray-400 space-y-1">
-              <li>**Frontend** : Nuxt 3 (Vue.js 3), Tailwind CSS, WebSockets, PWA (Service Workers)</li>
-              <li>**Backend** : Java 17 / Spring Boot 3, Spring Security + JWT, PostgreSQL, Docker</li>
+              <li>Frontend : Nuxt 3 (Vue.js 3), Tailwind CSS, WebSockets, PWA (Service Workers)</li>
+              <li>Backend : Java 17 / Spring Boot 3, Spring Security + JWT, PostgreSQL, Docker</li>
             </ul>
           </div>
           <div class="mb-6">
             <h4 class="text-xl font-semibold text-gray-800 dark:text-gray-200 mb-2">Compétences Démontrées :</h4>
             <ul class="list-disc list-inside text-gray-700 dark:text-gray-400 space-y-1">
-              <li>**Architecture & Clean Code** : Conception d'une architecture modulaire et maintenable. Voir <a href="https://gitlab.com/kamilathosseni4/auth-system/-/blob/main/docs/ARCHITECTURE.md" target="_blank" class="text-blue-500 hover:underline">ARCHITECTURE.md</a></li>
-              <li>**DevOps / CI-CD** : Mise en place d'un pipeline GitLab CI/CD pour l'intégration et le déploiement continus. <a href="https://gitlab.com/kamilathosseni4/auth-system/-/pipelines" target="_blank" class="text-blue-500 hover:underline">Voir les Pipelines</a></li>
-              <li>**Développement Temps Réel** : Implémentation de la synchronisation des tâches via WebSockets pour une expérience utilisateur dynamique.</li>
-              <li>**Sécurité API** : Gestion de l'authentification et de l'autorisation via JWT avec Spring Security.</li>
-              <li>**Conteneurisation & Déploiement** : Utilisation de Docker pour la conteneurisation et déploiement sur Render.</li>
+              <li>Architecture & Clean Code : Conception d'une architecture modulaire et maintenable. Voir <a href="https://gitlab.com/kamilathosseni4/auth-system/-/blob/main/docs/ARCHITECTURE.md" target="_blank" class="text-blue-500 hover:underline">ARCHITECTURE.md</a></li>
+              <li>DevOps / CI-CD : Mise en place d'un pipeline GitLab CI/CD pour l'intégration et le déploiement continus. <a href="https://gitlab.com/kamilathosseni4/auth-system/-/pipelines" target="_blank" class="text-blue-500 hover:underline">Voir les Pipelines</a></li>
+              <li>Développement Temps Réel : Implémentation de la synchronisation des tâches via WebSockets pour une expérience utilisateur dynamique.</li>
+              <li>Sécurité API : Gestion de l'authentification et de l'autorisation via JWT avec Spring Security.</li>
+              <li>Conteneurisation & Déploiement : Utilisation de Docker pour la conteneurisation et déploiement sur Render.</li>
             </ul>
           </div>
           <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4 mt-6">
@@ -131,13 +131,10 @@
 </template>
 
 <script setup>
-// Vous pouvez ajouter des scripts Vue ici si nécessaire, par exemple pour des animations ou des données dynamiques.
-// Pour ce portfolio statique, ce n'est pas strictement nécessaire.
-// Assurez-vous d'avoir une police comme 'Inter' importée globalement si vous la spécifiez dans le CSS.
+
 </script>
 
 <style>
-/* Vous pouvez ajouter des styles globaux ici ou utiliser Tailwind CSS */
 body {
   font-family: 'Inter', sans-serif; /* Exemple: Assurez-vous d'importer cette police via Google Fonts ou autre */
 }
